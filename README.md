@@ -1,6 +1,8 @@
 ![](https://img.shields.io/maintenance/no/2020)
 
 # check-button-card
+
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=custom-cards&repository=check-button-card&category=plugin)
 ![](images/example.gif)
 
 ## Description
@@ -14,10 +16,14 @@ Check Button Card is a button that tracks when it is last pressed, for the Home 
 - Undo unwanted changes.
 - Due mode to display the due time instead of last press time.
 
+<!-- ha-marketplace:exclude-start -->
+
 ## Installation
 Requires a working MQTT setup with discovery enabled in Home Assistant. For more information check out the Home Assistant [documentation](https://www.home-assistant.io/docs/mqtt/discovery/).
 
 The card will start in configuration mode and prompt you to create the MQTT config required for auto discovery. If the entity doesn't exist it will be created with the entity provided in the card config. After the button is configured the sensor will show up as a Home Assistant entity and is used by the card to track the last button press.
+
+<!-- ha-marketplace:exclude-end -->
 
 ## MQTT
 
